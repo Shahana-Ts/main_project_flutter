@@ -1,0 +1,39 @@
+{
+    "project_info": {
+        "project_number": "928358879847",
+        "project_id": "tutorapp-dda71",
+        "storage_bucket": "tutorapp-dda71.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:928358879847:android:d00f2eea37ba6f04713ac2",
+                "android_client_info": {
+                    "package_name": "com.example.tutor_app"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "928358879847-f7esspac3quvgcuf1utftij3vmhq199d.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyDsoDYNZA6bXYX2X9UZMnD4RMjvhI5htsg"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "928358879847-f7esspac3quvgcuf1utftij3vmhq199d.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
